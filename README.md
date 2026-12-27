@@ -1,2 +1,2 @@
 # gara-shield
-bot anti nuke full prj
+24 / 27
